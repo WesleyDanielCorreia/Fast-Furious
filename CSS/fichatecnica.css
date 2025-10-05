@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Bruno+Ace+SC&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    font-family: Nunito;
+}
+
+:root {
+    --pallete-color1: #fff;
+    --pallete-color2: #3c3c3c;
+    --pallete-color3: #515151;
+    --pallete-color4: #666666;
+    --pallete-color5: #rafaeka;
+    --pallete-color6: #b5b5b5;
+}
+
+#nav {
+    background-color: var(--pallete-color4);
+    color: var(--pallete-color1);
+}
+
+#nav a {
+    color: var(--pallete-color1);
+}
+
+
+.dropdown-menu {
+    background-color: var(--pallete-color4);
+}
+
+
+.drop:hover {
+    background-color: var(--pallete-color6);
+}
+
+#btn {
+    color: var(--pallete-color1);
+    border: #666666;
+    background-color: var(--pallete-color4);
+    transition: ease-in-out 0.2s;
+    border-radius: 15px;
+}
+
+#btn:hover{
+    transform: scale(1.1);
+}
+
+.ani{
+    color: var(--pallete-color1);
+    transition: ease-in-out 0.2s ;
+    
+}
+
+.ani:hover{
+
+    color: var(--pallete-color2);
+    background-color: var(--pallete-color3);
+    border-radius: 15px;
+}
+
+#title {    
+    font-family: "Bruno Ace SC", sans-serif;
+}
+
+
+
+#grandao{
+    width: 100%;
+    border-radius: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 30px;
+    
+
+}
+
+.joinha{
+    display: flex;
+}
+
+.joinha h2{
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.img-fluid{
+    max-width: 100%;
+    height: 100px;
+    
+}
+#mamao{
+    margin-top: 25px;
+}
+
+#jujuba{
+    margin-top: 25px;
+}
+.carousel{
+    margin-top: 40px;
+}
+
+.name{
+    margin-bottom: 150px;
+}
+.logoH{
+    height: 100px;
+    width: 130px;
+}
+

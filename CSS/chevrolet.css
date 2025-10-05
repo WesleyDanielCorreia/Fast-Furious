@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Bruno+Ace+SC&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    font-family:Nunito ;
+}
+
+:root{
+    --pallete-color1: #fff;
+    --pallete-color2: #3c3c3c;
+    --pallete-color3: #515151;
+    --pallete-color4: #666666;
+    --pallete-color5: #8c8c8c;
+    --pallete-color6: #b5b5b5;
+}
+
+#nav {
+    background-color: var(--pallete-color4);
+    color: var(--pallete-color1);
+}
+
+#nav a{
+    color: var(--pallete-color1);
+}
+
+
+.dropdown-menu {
+    background-color: var(--pallete-color4);
+}
+
+
+.drop:hover{
+    background-color: var(--pallete-color6);
+}
+
+#btn {
+    color: var(--pallete-color1);
+    border: #666666;
+    background-color: var(--pallete-color4);
+    transition: ease-in-out 0.2s;
+    border-radius: 15px;
+}
+
+.ani{
+    color: var(--pallete-color1);
+    transition: ease-in-out 0.2s ;
+    
+}
+
+.ani:hover{
+
+    color: var(--pallete-color2);
+    background-color: var(--pallete-color3);
+    border-radius: 15px;
+}
+
+#btn:hover{
+    transform: scale(1.1);
+}
+
+#title{
+    font-family: "Bruno Ace SC", sans-serif ;
+}
+
+.cv{
+    width: 150px;
+    height: auto;
+}
+
+.centercol{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.card{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+.en{
+    background-color: #666666;
+    border-color: #666666;
+}
+
+.en:hover{
+    background-color: #3c3c3c;
+    border-color: #3c3c3c;
+}
+#low {
+    padding-top: 50px;
+    background-color: var(--pallete-color4);
+}
+
+#o {
+    margin-bottom: 30px;
+
+}
+
+#footer {
+    color: #fff;
+}
+
+.row {
+    padding: 0;
+}
+
+#low2 {
+    background-color: var(--pallete-color4);
+}
+
+a {
+    text-decoration: none;
+    color: var(--pallete-color1);
+}
+
+#title2 {
+    text-align: center;
+    padding-bottom: 50px;
+    color: #fff;
+}
+
+.line {
+    width: 50%;
+    height: 2px;
+    background-color: var(--pallete-color1);
+}
+
+#footer2 {
+    padding-top: 25px;
+    text-align: center;
+    color: #fff;
+}
+
+#icon {
+    width: auto;
+    height: 50px;
+}
+
+#icon2 {
+    padding-bottom: 50px;
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+#low3 {
+    padding-top: 20px;
+    background-color: var(--pallete-color4);
+    padding-bottom: 35px;
+    color: #fff;
+}
+
+
+#title3 {
+    text-align: center;
+}
+
+#box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+#word {
+    margin-top: 20px;
+    font-family: Nunito;
+    color: #fff;
+}
+
+#carroseltitulo{
+    position: relative;
+}
+
+#logocarrosel{
+    position: absolute; 
+    z-index: 99999; 
+    left: 100px;
+    margin-top: 10px;
+    
+}
+
+.img-fluid{
+    height: 100px;
+    width: auto;
+}
+
+@media (max-width: 480px){
+    .img-fluid{
+        height: 60px;
+        width: auto;
+    }
+    #logocarrosel{
+        position: absolute; 
+        z-index: 99999; 
+        left: 20px;
+        margin-top: 10px;
+        
+    }
+}
+
+/*Rodapé*/
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.footer_padding{
+    color: #fff;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    background-color: var(--pallete-color4);
+}
+.footer{
+    color: #fff;
+    padding-top: 10px;
+    background-color: var(--pallete-color4);
+}
+.footer_logo{
+    height: 30px;
+    width: auto;
+}
+#footer{
+    display: flex;
+    justify-content: center;
+}
+.line{
+    width: 100%;
+    height: 1px;
+    background-color: #fff;
+}
+.space{
+    margin-left: 30px;
+}
+#click{
+    transition: 0.2s;
+    cursor:pointer;
+    transition-timing-function: ease-in-out;
+}
+#null{
+    cursor:default;
+}
+#click:hover{
+    scale: 1.1;
+}
+/*Copiar aqui*/
+
+
